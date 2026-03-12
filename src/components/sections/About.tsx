@@ -26,20 +26,13 @@ export default function About() {
           {/* Decorative elements to give a tech-focused premium layout */}
           <div className="absolute -inset-4 bg-gradient-to-tr from-zinc-800 to-transparent rounded-2xl blur-xl opacity-50"></div>
           <div className="relative aspect-square md:aspect-[4/3] w-full max-w-md mx-auto rounded-2xl overflow-hidden border border-white/10 bg-zinc-900 group">
-            {/* Fallback pattern if image is not immediately available, replacing with a cool data mesh vibe */}
-            <div className="absolute inset-0 flex items-center justify-center bg-zinc-900 overflow-hidden">
-               <svg className="w-full h-full opacity-30 text-zinc-700" fill="none" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" stroke="currentColor">
-                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="0.5" d="M 10 50 L 30 20 L 70 80 L 90 50" />
-                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="0.5" d="M 20 80 L 50 50 L 80 20" />
-                 <circle cx="30" cy="20" r="2" fill="currentColor" />
-                 <circle cx="70" cy="80" r="2" fill="currentColor" />
-                 <circle cx="50" cy="50" r="2" fill="currentColor" />
-               </svg>
-            </div>
-            
-            {/* If the user has a local headshot at public/images/profile.jpg we could put it here like this: 
-              <Image src="/images/profile.jpg" alt="Bibhu Bhushan Sinha" fill className="object-cover grayscale hover:grayscale-0 transition-all duration-500 z-10" /> 
-            */}
+            <Image 
+              src="/images/profile.png" 
+              alt="Bibhu Bhushan Sinha - 3D Avatar" 
+              fill 
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover hover:scale-105 transition-all duration-700 z-10" 
+            />
           </div>
         </div>
       </div>
