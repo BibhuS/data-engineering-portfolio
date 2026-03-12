@@ -57,12 +57,12 @@ export default function Projects() {
             {/* Project Details side */}
             <div className="w-full lg:w-1/2 flex flex-col justify-center">
               <div className="mb-6 flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full border border-white/10 bg-zinc-900 flex items-center justify-center">
+                <div className="w-12 h-12 rounded-full border border-blue-500/20 bg-blue-500/10 flex items-center justify-center shadow-[0_0_15px_rgba(59,130,246,0.15)]">
                   {project.icon}
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold tracking-tight text-white">{project.title}</h3>
-                  <p className="text-zinc-500 font-medium">{project.role}</p>
+                  <p className="text-blue-400 font-medium">{project.role}</p>
                 </div>
               </div>
 
@@ -86,7 +86,7 @@ export default function Projects() {
                   <div className="text-xs uppercase tracking-wider text-zinc-500 font-bold mb-3">Core Stack</div>
                   <div className="flex flex-wrap gap-2">
                     {project.tech.map(t => (
-                      <Badge key={t}>{t}</Badge>
+                      <Badge key={t} className="border-blue-500/30 bg-blue-500/10 text-blue-200">{t}</Badge>
                     ))}
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function Projects() {
                 <div className="flex flex-wrap gap-x-8 gap-y-4 pt-6 border-t border-white/10">
                   {project.metrics.map(metric => (
                     <div key={metric} className="flex items-center gap-2 text-sm font-semibold text-white">
-                      <ArrowUpRight size={16} className="text-zinc-500" />
+                      <ArrowUpRight size={16} className="text-blue-400" />
                       {metric}
                     </div>
                   ))}
@@ -104,22 +104,22 @@ export default function Projects() {
 
             {/* Simulated Architecture Diagram Side */}
             <div className="w-full lg:w-1/2">
-              <div className="relative aspect-video lg:aspect-square w-full rounded-2xl bg-zinc-900/50 border border-white/10 overflow-hidden group-hover:border-zinc-700 transition-colors duration-500 flex items-center justify-center">
+              <div className="relative aspect-video lg:aspect-square w-full rounded-2xl bg-zinc-900 border border-white/5 overflow-hidden group-hover:border-blue-500/30 group-hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] transition-all duration-500 flex items-center justify-center">
                 {/* Abstract mockup representing architectural pipelines */}
                 <div className="absolute inset-0 p-8 flex flex-col justify-between">
-                  <div className="w-full h-1/4 rounded bg-zinc-800/50 border border-white/5 flex items-center justify-center text-zinc-600 text-sm font-mono relative overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full animate-[shimmer_3s_infinite]" />
+                  <div className="w-full h-1/4 rounded bg-blue-900/10 border border-blue-500/20 flex items-center justify-center text-blue-300 text-sm font-mono relative overflow-hidden backdrop-blur-sm">
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-blue-400/10 to-transparent -translate-x-full animate-[shimmer_3s_infinite]" />
                     Ingestion Layer
                   </div>
                   <div className="flex justify-between h-1/3">
-                    <div className="w-[30%] h-full rounded bg-zinc-800/50 border border-white/5 flex items-center justify-center text-zinc-600 text-sm font-mono relative overflow-hidden">
+                    <div className="w-[30%] h-full rounded bg-indigo-900/10 border border-indigo-500/20 flex items-center justify-center text-indigo-300 text-sm font-mono relative overflow-hidden backdrop-blur-sm">
                       Stream Processing
                     </div>
-                    <div className="w-[30%] h-full rounded bg-zinc-800/50 border border-white/5 flex items-center justify-center text-zinc-600 text-sm font-mono relative overflow-hidden">
+                    <div className="w-[30%] h-full rounded bg-indigo-900/10 border border-indigo-500/20 flex items-center justify-center text-indigo-300 text-sm font-mono relative overflow-hidden backdrop-blur-sm">
                       Batch Processing
                     </div>
                   </div>
-                  <div className="w-full h-1/4 rounded bg-zinc-800/50 border border-white/5 flex items-center justify-center text-zinc-600 text-sm font-mono relative overflow-hidden">
+                  <div className="w-full h-1/4 rounded bg-cyan-900/10 border border-cyan-500/20 flex items-center justify-center text-cyan-300 text-sm font-mono relative overflow-hidden backdrop-blur-sm">
                      Serving & Distribution Layer
                   </div>
                 </div>
